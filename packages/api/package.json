@@ -1,0 +1,26 @@
+{
+  "name": "@test-repo-2/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@test-repo-2/auth": "workspace:*",
+    "@test-repo-2/env": "workspace:*",
+    "@trpc/client": "catalog:",
+    "@trpc/server": "catalog:",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@test-repo-2/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
